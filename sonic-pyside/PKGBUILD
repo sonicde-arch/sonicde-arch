@@ -10,7 +10,7 @@ pkgname=(
 	'sonic-shiboken6-generator'
 )
 pkgver=6.11.2.2
-pkgrel=2
+pkgrel=3
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-pyside'
 license=(
@@ -89,6 +89,7 @@ package_sonic-shiboken6() {
 		'libgcc'
 		'libstdc++'
 		'python'
+		'python-numpy'
 	)
 	provides=("shiboken6")
 	conflicts=('shiboken6')
