@@ -9,12 +9,16 @@ pkgrel=1
 pkgdesc='Plugin based library to create window decorations'
 arch=('x86_64')
 url='https://github.com/Sonic-DE/sonic-decoration'
-license=('LGPL-2.0-or-later')
+license=(
+	'GPL-2.0-or-later'
+	'LGPL-2.0-or-later'
+)
 depends=(
 	'glibc'
 	'libstdc++'
 	'qt6-base'
 	'sonic-frameworks-internationalization'
+	'sonic-frameworks-logging'
 )
 makedepends=('sonic-frameworks-cmake-modules')
 provides=('kdecoration')
