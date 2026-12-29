@@ -40,7 +40,6 @@ depends=(
 	'sonic-frameworks-data-views'
 	'sonic-frameworks-dbus'
 	'sonic-frameworks-device-integration'
-	'sonic-frameworks-file-search'
 	'sonic-frameworks-gui-addons'
 	'sonic-frameworks-icon-themes'
 	'sonic-frameworks-internationalization'
