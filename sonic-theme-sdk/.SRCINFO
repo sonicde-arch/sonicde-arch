@@ -10,7 +10,6 @@ pkgbase = sonic-theme-sdk
 	makedepends = sonic-frameworks-doctools
 	depends = glibc
 	depends = libstdc++
-	depends = qt6-5compat
 	depends = qt6-base
 	depends = qt6-declarative
 	depends = sh

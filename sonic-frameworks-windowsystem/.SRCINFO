@@ -17,6 +17,7 @@ pkgbase = sonic-frameworks-windowsystem
 	depends = libxcb
 	depends = libxfixes
 	depends = qt6-base
+	depends = sonic-frameworks-logging
 	depends = xcb-util-keysyms
 	optdepends = qt6-declarative: QML bindings
 	provides = kwindowsystem

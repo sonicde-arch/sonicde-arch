@@ -1,6 +1,6 @@
 pkgbase = sonic-pyside
 	pkgver = 6.11.2.2
-	pkgrel = 2
+	pkgrel = 3
 	url = https://github.com/Sonic-DE/sonic-pyside
 	arch = x86_64
 	groups = sonicde
@@ -92,6 +92,7 @@ pkgname = sonic-shiboken6
 	depends = libgcc
 	depends = libstdc++
 	depends = python
+	depends = python-numpy
 	provides = shiboken6
 	conflicts = shiboken6
 

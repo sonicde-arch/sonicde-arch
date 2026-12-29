@@ -26,6 +26,7 @@ pkgbase = sonic-dr-robotnik
 	depends = sonic-frameworks-internationalization
 	depends = sonic-frameworks-io
 	depends = sonic-frameworks-keyring
+	depends = sonic-frameworks-logging
 	depends = sonic-frameworks-notifications
 	depends = sonic-frameworks-quick-ui
 	depends = sonic-frameworks-settings

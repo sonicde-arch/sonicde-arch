@@ -45,7 +45,6 @@ pkgbase = sonic-desktop-interface
 	depends = sonic-frameworks-data-views
 	depends = sonic-frameworks-dbus
 	depends = sonic-frameworks-device-integration
-	depends = sonic-frameworks-file-search
 	depends = sonic-frameworks-gui-addons
 	depends = sonic-frameworks-icon-themes
 	depends = sonic-frameworks-internationalization
