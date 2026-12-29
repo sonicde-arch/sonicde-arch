@@ -49,6 +49,7 @@ depends=(
 	'sonic-interface-libraries'
 	'sonic-keyboard'
 	'sonic-screen-library'
+	'sonic-silver'
 	'sonic-workspace'
 )
 makedepends=('sonic-frameworks-cmake-modules')
