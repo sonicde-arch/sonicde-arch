@@ -55,8 +55,8 @@ Once you added the public key, also add an entry for the SonicDE repository to t
 This repository contains the latest stable and tested SonicDE version.
 
 ```ini
-[sonicde]
-Server = https://sonicde-arch.github.io/$arch
+[sonicde-stable]
+Server = https://github.com/sonicde-arch/stable/releases/download/$arch
 ```
 
 #### Stable-Testing Repository
